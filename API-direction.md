@@ -286,7 +286,8 @@ lang=EN-US style='font-size:14.0pt'>&nbsp;</span></p>
 
 <p class=MsoListParagraph style='margin-left:21.0pt;text-indent:-21.0pt'><span
 lang=EN-US style='font-size:14.0pt'>3.<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span><span style='font-size:14.0pt;font-family:宋体'>获取热门帖子</span></p>
+</span></span><span style='font-size:14.0pt;font-family:宋体'>获取热门帖子</span><span
+lang=EN-US style='font-size:14.0pt'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span></p>
 
 <p class=MsoListParagraph style='margin-left:21.0pt;text-indent:0cm'><span
 lang=EN-US style='font-size:14.0pt'>/api/hotPosts &nbsp;GET</span></p>
@@ -351,7 +352,7 @@ style='font-size:14.0pt;font-family:宋体'>数据样例</span></p>
   <p class=MsoNormal><span lang=EN-US>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &quot;subject_id&quot;:1,</span></p>
   <p class=MsoNormal><span lang=EN-US>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &quot;ba_id&quot;:1,</span></p>
   <p class=MsoNormal><span lang=EN-US>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &quot;last_comment_at&quot;:1448711254,</span></p>
-  <p class=MsoNormal><span lang=EN-US>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &quot;last_comment_id&quot;:1,</span></p>
+  <p class=MsoNormal><span lang=EN-US>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &quot;last_comment_id&quot;:1,</span></p>
   <p class=MsoNormal><span lang=EN-US>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &quot;created_at&quot;:1448711254,</span></p>
   <p class=MsoNormal><span lang=EN-US>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &quot;updated_at&quot;:1448711254</span></p>
   <p class=MsoNormal><span lang=EN-US>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; },</span></p>
@@ -395,7 +396,7 @@ lang=EN-US style='font-size:14.0pt'>4.<span style='font:7.0pt "Times New Roman"'
 </span></span><span style='font-size:14.0pt;font-family:宋体'>获取帖子详情</span></p>
 
 <p class=MsoListParagraph style='margin-left:21.0pt;text-indent:0cm'><span
-lang=EN-US style='font-size:14.0pt'>/api/postDetail &nbsp;GET</span></p>
+lang=EN-US style='font-size:14.0pt'>/api/post/{pid} &nbsp;GET</span></p>
 
 <p class=MsoListParagraph style='margin-left:21.0pt;text-indent:0cm'><span
 style='font-size:14.0pt;font-family:宋体'>请求参数</span></p>
@@ -410,8 +411,9 @@ style='font-size:14.0pt;font-family:宋体'>请求参数</span></p>
   </td>
   <td width=262 valign=top style='width:196.8pt;border:solid windowtext 1.0pt;
   border-left:none;padding:0cm 5.4pt 0cm 5.4pt'>
-  <p class=MsoListParagraph style='text-indent:0cm'><span style='font-size:
-  14.0pt;font-family:宋体'>必选</span></p>
+  <p class=MsoListParagraph style='text-indent:0cm'><span lang=EN-US
+  style='font-size:14.0pt'>url</span><span style='font-size:14.0pt;font-family:
+  宋体'>参数，必选</span></p>
   </td>
  </tr>
 </table>
@@ -584,8 +586,8 @@ style='font-size:14.0pt;font-family:宋体'>返回数据样例</span></p>
   &quot;updated_at&quot;: 1448711254</span></p>
   <p class=MsoListParagraph><span lang=EN-US>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
   },</span></p>
-  <p class=MsoListParagraph><span lang=EN-US>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  &nbsp;{</span></p>
+  <p class=MsoListParagraph><span lang=EN-US>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  {</span></p>
   <p class=MsoListParagraph><span lang=EN-US>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
   &quot;cid&quot;: 1,</span></p>
   <p class=MsoListParagraph><span lang=EN-US>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
