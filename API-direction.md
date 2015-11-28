@@ -389,10 +389,139 @@ style='font-size:14.0pt;font-family:宋体'>数据样例</span></p>
  </tr>
 </table>
 
+<p class=MsoListParagraph style='margin-left:21.0pt;text-indent:-21.0pt'><span
+lang=EN-US style='font-size:14.0pt'>4.<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></span><span style='font-size:14.0pt;font-family:宋体'>发帖</span></p>
+
+<p class=MsoListParagraph style='margin-left:21.0pt;text-indent:0cm'><span
+lang=EN-US style='font-size:14.0pt'>/api/post/create POST</span></p>
+
+<p class=MsoListParagraph style='margin-left:21.0pt;text-indent:0cm'><span
+style='font-size:14.0pt;font-family:宋体'>请求参数</span></p>
+
+<table class=MsoTableGrid border=1 cellspacing=0 cellpadding=0
+ style='margin-left:21.0pt;border-collapse:collapse;border:none'>
+ <tr>
+  <td width=277 valign=top style='width:207.4pt;border:solid windowtext 1.0pt;
+  padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoListParagraph style='text-indent:0cm'><span lang=EN-US
+  style='font-size:14.0pt'>title</span></p>
+  </td>
+  <td width=277 valign=top style='width:207.4pt;border:solid windowtext 1.0pt;
+  border-left:none;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoListParagraph style='text-indent:0cm'><span style='font-size:
+  14.0pt;font-family:宋体'>必选</span></p>
+  </td>
+ </tr>
+ <tr>
+  <td width=277 valign=top style='width:207.4pt;border:solid windowtext 1.0pt;
+  border-top:none;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoListParagraph style='text-indent:0cm'><span lang=EN-US
+  style='font-size:14.0pt'>content</span></p>
+  </td>
+  <td width=277 valign=top style='width:207.4pt;border-top:none;border-left:
+  none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
+  padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoListParagraph style='text-indent:0cm'><span style='font-size:
+  14.0pt;font-family:宋体'>必选</span></p>
+  </td>
+ </tr>
+ <tr>
+  <td width=277 valign=top style='width:207.4pt;border:solid windowtext 1.0pt;
+  border-top:none;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoListParagraph style='text-indent:0cm'><span lang=EN-US
+  style='font-size:14.0pt'>pics</span></p>
+  </td>
+  <td width=277 valign=top style='width:207.4pt;border-top:none;border-left:
+  none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
+  padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoListParagraph style='text-indent:0cm'><span style='font-size:
+  14.0pt;font-family:宋体'>可选</span></p>
+  </td>
+ </tr>
+ <tr>
+  <td width=277 valign=top style='width:207.4pt;border:solid windowtext 1.0pt;
+  border-top:none;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoListParagraph style='text-indent:0cm'><span lang=EN-US
+  style='font-size:14.0pt'>at_users</span></p>
+  </td>
+  <td width=277 valign=top style='width:207.4pt;border-top:none;border-left:
+  none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
+  padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoListParagraph style='text-indent:0cm'><span style='font-size:
+  14.0pt;font-family:宋体'>可选</span></p>
+  </td>
+ </tr>
+ <tr>
+  <td width=277 valign=top style='width:207.4pt;border:solid windowtext 1.0pt;
+  border-top:none;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoListParagraph style='text-indent:0cm'><span lang=EN-US
+  style='font-size:14.0pt'>subject_id</span></p>
+  </td>
+  <td width=277 valign=top style='width:207.4pt;border-top:none;border-left:
+  none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
+  padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoListParagraph style='text-indent:0cm'><span style='font-size:
+  14.0pt;font-family:宋体'>可选</span></p>
+  </td>
+ </tr>
+ <tr>
+  <td width=277 valign=top style='width:207.4pt;border:solid windowtext 1.0pt;
+  border-top:none;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoListParagraph style='text-indent:0cm'><span lang=EN-US
+  style='font-size:14.0pt'>ba_id</span></p>
+  </td>
+  <td width=277 valign=top style='width:207.4pt;border-top:none;border-left:
+  none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
+  padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoListParagraph style='text-indent:0cm'><span style='font-size:
+  14.0pt;font-family:宋体'>可选</span></p>
+  </td>
+ </tr>
+</table>
+
+<p class=MsoNormal><span lang=EN-US style='font-size:14.0pt'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span><span
+style='font-size:14.0pt;font-family:宋体'>数据样例</span></p>
+
+<p class=MsoNormal><span lang=EN-US style='font-size:14.0pt'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span></p>
+
+<table class=MsoTableGrid border=1 cellspacing=0 cellpadding=0
+ style='margin-left:20.9pt;border-collapse:collapse;border:none'>
+ <tr>
+  <td width=38 valign=top style='width:1.0cm;border:solid windowtext 1.0pt;
+  padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal><span style='font-size:14.0pt;font-family:宋体'>成功</span></p>
+  </td>
+  <td width=510 valign=top style='width:382.7pt;border:solid windowtext 1.0pt;
+  border-left:none;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal><span lang=EN-US style='font-size:12.0pt'>{</span></p>
+  <p class=MsoNormal><span lang=EN-US style='font-size:12.0pt'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &quot;errno&quot;:0,</span></p>
+  <p class=MsoNormal><span lang=EN-US style='font-size:12.0pt'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &quot;msg&quot;:&quot;success&quot;,</span></p>
+  <p class=MsoNormal><span lang=EN-US style='font-size:12.0pt'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &quot;pid&quot;:1</span></p>
+  <p class=MsoNormal><span lang=EN-US style='font-size:12.0pt'>}</span></p>
+  </td>
+ </tr>
+ <tr>
+  <td width=38 valign=top style='width:1.0cm;border:solid windowtext 1.0pt;
+  border-top:none;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal><span style='font-size:14.0pt;font-family:宋体'>失败</span></p>
+  </td>
+  <td width=510 valign=top style='width:382.7pt;border-top:none;border-left:
+  none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
+  padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal><span lang=EN-US style='font-size:12.0pt'>{</span></p>
+  <p class=MsoNormal><span lang=EN-US style='font-size:12.0pt'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &quot;errno&quot;:1,</span></p>
+  <p class=MsoNormal><span lang=EN-US style='font-size:12.0pt'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &quot;msg&quot;:&quot;some
+  error&quot;,</span></p>
+  <p class=MsoNormal><span lang=EN-US style='font-size:12.0pt'>}</span></p>
+  </td>
+ </tr>
+</table>
+
 <p class=MsoNormal><span lang=EN-US style='font-size:14.0pt'>&nbsp;</span></p>
 
 <p class=MsoListParagraph style='margin-left:21.0pt;text-indent:-21.0pt'><span
-lang=EN-US style='font-size:14.0pt'>4.<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+lang=EN-US style='font-size:14.0pt'>5.<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 </span></span><span style='font-size:14.0pt;font-family:宋体'>获取帖子详情</span></p>
 
 <p class=MsoListParagraph style='margin-left:21.0pt;text-indent:0cm'><span
@@ -476,7 +605,7 @@ style='font-size:14.0pt;font-family:宋体'>数据样例</span></p>
 lang=EN-US style='font-size:14.0pt'>&nbsp;</span></p>
 
 <p class=MsoListParagraph style='margin-left:21.0pt;text-indent:-21.0pt'><span
-lang=EN-US style='font-size:14.0pt'>5.<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+lang=EN-US style='font-size:14.0pt'>6.<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 </span></span><span style='font-size:14.0pt;font-family:宋体'>获取帖子楼和评论</span></p>
 
 <p class=MsoListParagraph style='margin-left:21.0pt;text-indent:0cm'><span
@@ -658,7 +787,7 @@ style='font-size:14.0pt;font-family:宋体'>返回数据样例</span></p>
 <p class=MsoNormal><span lang=EN-US style='font-size:14.0pt'>&nbsp;</span></p>
 
 <p class=MsoListParagraph style='margin-left:21.0pt;text-indent:-21.0pt'><span
-lang=EN-US style='font-size:14.0pt'>6.<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+lang=EN-US style='font-size:14.0pt'>7.<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 </span></span><span style='font-size:14.0pt;font-family:宋体'>回复帖子</span></p>
 
 <p class=MsoListParagraph style='margin-left:21.0pt;text-indent:0cm'><span
@@ -762,7 +891,7 @@ style='font-size:14.0pt;font-family:宋体'>数据样例</span></p>
 lang=EN-US style='font-size:14.0pt'>&nbsp;</span></p>
 
 <p class=MsoListParagraph style='margin-left:21.0pt;text-indent:-21.0pt'><span
-lang=EN-US style='font-size:14.0pt'>7.<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+lang=EN-US style='font-size:14.0pt'>8.<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 </span></span><span style='font-size:14.0pt;font-family:宋体'>评论楼</span></p>
 
 <p class=MsoListParagraph style='margin-left:21.0pt;text-indent:0cm'><span
@@ -852,7 +981,7 @@ style='font-size:14.0pt;font-family:宋体'>数据样例</span></p>
 lang=EN-US style='font-size:14.0pt'>&nbsp;</span></p>
 
 <p class=MsoListParagraph style='margin-left:21.0pt;text-indent:-21.0pt'><span
-lang=EN-US style='font-size:14.0pt'>8.<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+lang=EN-US style='font-size:14.0pt'>9.<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 </span></span><span style='font-size:14.0pt;font-family:宋体'>删除帖子</span></p>
 
 <p class=MsoListParagraph style='margin-left:21.0pt;text-indent:0cm'><span
@@ -878,7 +1007,7 @@ lang=EN-US style='font-size:14.0pt'>/api/post &nbsp;delete</span></p>
 style='font-size:14.0pt;font-family:宋体'>数据样例略</span></p>
 
 <p class=MsoListParagraph style='margin-left:21.0pt;text-indent:-21.0pt'><span
-lang=EN-US style='font-size:14.0pt'>9.<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+lang=EN-US style='font-size:14.0pt'>10.<span style='font:7.0pt "Times New Roman"'>&nbsp;
 </span></span><span style='font-size:14.0pt;font-family:宋体'>删除楼</span></p>
 
 <p class=MsoListParagraph style='margin-left:21.0pt;text-indent:0cm'><span
@@ -910,7 +1039,7 @@ lang=EN-US style='font-size:14.0pt'>&nbsp;</span></p>
 lang=EN-US style='font-size:14.0pt'>&nbsp;</span></p>
 
 <p class=MsoListParagraph style='margin-left:21.0pt;text-indent:-21.0pt'><span
-lang=EN-US style='font-size:14.0pt'>10.<span style='font:7.0pt "Times New Roman"'>&nbsp;
+lang=EN-US style='font-size:14.0pt'>11.<span style='font:7.0pt "Times New Roman"'>&nbsp;
 </span></span><span style='font-size:14.0pt;font-family:宋体'>删除评论</span></p>
 
 <p class=MsoListParagraph style='margin-left:21.0pt;text-indent:0cm'><span
