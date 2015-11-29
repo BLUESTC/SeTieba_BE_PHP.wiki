@@ -7,6 +7,6 @@
 | [/api/hotPosts](api_hotPosts) | 获取热门帖子接口|GET|
 | [/api/post/create](api_postCreate) | 发帖接口|POST|
 | [/api/post/{pid} ](api_postDetail) | 获取帖子详情接口|GET|
-| [/api/floorDetail](api_postDetail) | 获取帖子楼和评论|GET|
+| [/api/floorDetail](api_floorDetail) | 获取帖子楼和评论|GET|
 | [/api/replyPost](api_replyPost) | 回复帖子接口|POST|
 | [/api/comFloor](api_comFloor) | 评论楼接口|POST|
