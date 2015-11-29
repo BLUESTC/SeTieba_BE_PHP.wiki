@@ -1,6 +1,6 @@
 # 发帖接口
 
-`/api/post/create POST`
+`/api/post POST`
 
 ### 参数
 
@@ -10,8 +10,8 @@
 | content | String | true |  |
 | pics| String | false |  |
 | at_users| String | false |  |
-| ba_id| String | false |  |
-| subject_id| String | false |  |
+| ba_id| String | true |  |
+| subject_id| String | true |  |
 
 ### 返回结果  
 ####fail
