@@ -1,6 +1,6 @@
 # 用户登录接口
 
-`/api/auth`
+`/api/auth POST`
 
 ### 参数
 
