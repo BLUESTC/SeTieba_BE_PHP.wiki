@@ -11,6 +11,6 @@ web端访问的地址  区别与api路径
 | /login | -- | 登陆 |
 | /register | -- | 注册 |
 | /dashboard | -- | 个人中心 |
-|/ba/xxx | -- | 显示某个贴吧的帖子列表 |
-|/subject/xxx | -- | 显示某个话题的帖子列表 |
-|/post/xxx | -- | 帖子详情页 |
+|/ba/:bid | 贴吧的id | 显示某个贴吧的帖子列表 |
+|/subject/:sid | 话题的id | 显示某个话题的帖子列表 |
+|/post/:pid | 帖子的id | 帖子详情页 |
