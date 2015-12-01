@@ -11,9 +11,9 @@
 | [/api/replyPost](api_replyPost) | 回复帖子接口|POST|
 | [/api/comFloor](api_comFloor) | 评论楼接口|POST|
 
-##删除资源接口
+##删除资源接口,均使用标准成功失败返回
 | Router | description |method|
 | ------ | ----------- |-----|
-| [/api/post](api_comDe) | 删除帖子接口|Delete|
-| [/api/floor](api_floorDe) | 删除楼接口|Delete|
-| [/api/comment](api_comDe) | 删除评论接口|Delete|
+| /api/post | 删除帖子接口|Delete|
+| /api/floor| 删除楼接口|Delete|
+| /api/comment| 删除评论接口|Delete|
