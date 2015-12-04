@@ -6,7 +6,7 @@
 
 | name | type | require | descrition |
 | --- | ---- | ----- | ---- |
-| b_id | String | true | 要关注的贴吧id |
+| ba_id | String | true | 要关注的贴吧id |
 
 
 ### 返回结果  
