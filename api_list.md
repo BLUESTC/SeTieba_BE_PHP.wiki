@@ -11,7 +11,7 @@
 | [/api/replyPost](api_replyPost) | 回复帖子接口|POST|
 | [/api/comFloor](api_comFloor) | 评论楼接口|POST|
 | [api/ba](api_baCreate) | 建立贴吧|POST|
-| [api/user/ba](api_baCreate) | 关注贴吧|POST|
+| [api/user/ba](api_baFollow) | 关注贴吧|POST|
 | [api/user/ba](api_baIndex) |获取用户关注贴吧列表|GET|
 ##删除资源接口,均使用标准成功失败返回
 | Router | description |method|
