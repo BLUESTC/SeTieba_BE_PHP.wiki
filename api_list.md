@@ -19,3 +19,4 @@
 | /api/post | 删除帖子接口|Delete|
 | /api/floor| 删除楼接口|Delete|
 | /api/comment| 删除评论接口|Delete|
+| /api/ba| 删除贴吧关注接口|Delete|
